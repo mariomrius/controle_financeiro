@@ -1,17 +1,18 @@
+
 {
-  "id": "/controle-financeiro/",
+  "id": "/controle_financeiro/",
   "name": "Controle Financeiro",
   "short_name": "Finanças",
   "description": "Controle pessoal de despesas, receitas e pagamentos.",
   "lang": "pt-BR",
-  "start_url": "/controle-financeiro/",
-  "scope": "/controle-financeiro/",
+  "start_url": "/controle_financeiro/",
+  "scope": "/controle_financeiro/",
   "display": "standalone",
   "background_color": "#f5f7fb",
   "theme_color": "#172554",
   "icons": [
     {
-      "src": "/controle-financeiro/app-icon.svg",
+      "src": "/controle_financeiro/app-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
